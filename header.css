@@ -1,0 +1,62 @@
+.logo{
+    width: auto;
+    height: auto;
+    display: flex;
+    padding-left: 50px;
+}
+
+.logo img{
+    width: 65px;
+    border-radius: 20px;
+}
+
+#sobre{
+    display: flex;
+    justify-content: center;
+}
+
+nav{
+    width: 99%;
+    border-radius: 10px;
+    margin-top: 0.3rem;
+    height: auto;
+    padding: 8 0px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    position: fixed;
+    top: 0;
+    background-color: rgba(240, 248, 255, 0.048);
+    backdrop-filter: blur(10px);
+
+}
+
+nav ul{
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+
+nav ul a{
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.695);
+    transition: all ease-in-out 0.3s;
+}
+
+nav ul a:hover{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+
+}
+
+section a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    padding: 0px 50px 0px 0px;
+    transition: all ease-in-out 0.3s;
+}
+
+section a:hover{
+    color: rgb(255, 204, 0);
+}
